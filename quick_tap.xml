@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Quick Tap feature configuration -->
+<config>
+    <!-- Feature identifying devices that support Quick Tap -->
+    <feature name="com.google.android.feature.QUICK_TAP" />
+</config>
